@@ -6,8 +6,13 @@ license = "MIT/Apache-2.0"
 description = "An implementation of the stringprep algorithm"
 repository = "https://github.com/sfackler/rust-stringprep"
 readme = "README.md"
+edition = "2021"
+rust-version = "1.81"
+
+[features]
+std = ["unicode-bidi/std", "unicode-normalization/std"]
 
 [dependencies]
-unicode-bidi = "0.3"
-unicode-normalization = "0.1"
+unicode-bidi = { version = "0.3", default-features = false, features = ["hardcoded-data"] }
+unicode-normalization = { version = "0.1", default-features = false }
 unicode-properties = "0.1.1"
