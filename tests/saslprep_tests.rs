@@ -1,5 +1,5 @@
 // Integration tests from https://github.com/reklatsmasters/saslprep (MIT License)
-extern crate stringprep;
+extern crate ai_stringprep as stringprep;
 
 use stringprep::{saslprep, Error};
 

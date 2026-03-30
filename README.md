@@ -1,6 +1,9 @@
-# stringprep
+This is a fork of the [stringprep](https://crates.io/crates/stringprep) crate.
+The git repository is located at https://github.com/sfackler/rust-stringprep.
 
-[Documentation](https://docs.rs/stringprep)
+# ai-stringprep
+
+[Documentation](https://docs.rs/ai-stringprep)
 
 An implementation of the stringprep algorithm as defined in [RFC 3454][].
 

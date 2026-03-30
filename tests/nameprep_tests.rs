@@ -1,5 +1,5 @@
 // Integration tests from https://tools.ietf.org/html/draft-josefsson-idn-test-vectors-00
-extern crate stringprep;
+extern crate ai_stringprep as stringprep;
 
 use stringprep::{nameprep, Error};
 

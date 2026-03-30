@@ -1,10 +1,10 @@
 [package]
-name = "stringprep"
+name = "ai-stringprep"
 version = "0.1.5"
 authors = ["Steven Fackler <sfackler@gmail.com>"]
 license = "MIT/Apache-2.0"
-description = "An implementation of the stringprep algorithm"
-repository = "https://github.com/sfackler/rust-stringprep"
+description = "A no_std fork of stringprep"
+repository = "https://github.com/atom-planet-embrace/ai-rust-stringprep"
 readme = "README.md"
 edition = "2021"
 rust-version = "1.81"

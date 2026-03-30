@@ -1,5 +1,5 @@
 // Examples from http://josefsson.org/idn.php
-extern crate stringprep;
+extern crate ai_stringprep as stringprep;
 
 use stringprep::nodeprep;
 
